@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_PublishTargetUrl>C:\inetpub\wwwroot\enaira</_PublishTargetUrl>
+    <History>True|2021-09-13T17:07:07.5260029Z;True|2021-09-13T12:10:57.7143108+01:00;True|2021-09-13T08:24:06.7911939+01:00;True|2021-09-08T22:37:15.7942643+01:00;True|2021-09-08T21:47:43.1933521+01:00;</History>
+  </PropertyGroup>
+</Project>

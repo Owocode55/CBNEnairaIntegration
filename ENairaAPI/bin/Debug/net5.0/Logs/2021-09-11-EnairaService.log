@@ -1,0 +1,10 @@
+2021-09-11 16:07:34.8327|INFO|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+2021-09-11 16:07:34.9277|INFO|Microsoft.Hosting.Lifetime|Hosting environment: Development
+2021-09-11 16:07:34.9430|INFO|Microsoft.Hosting.Lifetime|Content root path: C:\Users\mosakuno\source\repos\CBN.eNaira\ENairaAPI
+2021-09-11 16:09:18.6435|INFO|OrganisationController|Request Email :medici.qa.test+cfb_teller@gmail.com,MfaCode:123456789,ClientID:1
+2021-09-11 16:09:32.6310|INFO|System.Net.Http.HttpClient.IGraphQLClient.LogicalHandler|Start processing HTTP request POST https://api.demo.bittcbdc.com/organization/login/graphql
+2021-09-11 16:09:32.6999|INFO|System.Net.Http.HttpClient.IGraphQLClient.ClientHandler|Sending HTTP request POST https://api.demo.bittcbdc.com/organization/login/graphql
+2021-09-11 16:09:36.9410|INFO|System.Net.Http.HttpClient.IGraphQLClient.ClientHandler|Received HTTP response headers after 4237.2267ms - 200
+2021-09-11 16:09:36.9410|INFO|System.Net.Http.HttpClient.IGraphQLClient.LogicalHandler|End processing HTTP request after 4320.2986ms - 200
+2021-09-11 16:09:38.3008|INFO|GraphQLClient|Response from Enaira service /organization/login/graphql is {"Status":false,"Code":null,"Message":null,"Data":null,"Errors":[{"Locations":[{"Column":40,"Line":1}],"Message":"Argument \"input\" has invalid value $input.\nIn field \"clientID\": Unknown field.","Path":null}]}
+2021-09-11 16:09:38.3008|INFO|OrganisationController|OrganizationLogin L39 Response {"Status":true,"Code":"00","Message":"SUCCESS","Data":null,"Errors":[{"Locations":[{"Column":40,"Line":1}],"Message":"Argument \"input\" has invalid value $input.\nIn field \"clientID\": Unknown field.","Path":null}]}
